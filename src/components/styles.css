@@ -1,0 +1,38 @@
+/* styles.css */
+
+.search-bar-container {
+    text-align: center;
+    margin-top: 20px;
+  }
+  
+  .search-bar-container input {
+    padding: 10px;
+    margin-right: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+  }
+  
+  .search-bar-container button {
+    padding: 10px 20px;
+    border-radius: 5px;
+    background: #007bff;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+  }
+  
+  .search-results {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .search-results li {
+    margin-top: 20px;
+  }
+  
+  .search-results img {
+    width: 100px;
+    height: 150px;
+    margin-right: 20px;
+  }
+  
